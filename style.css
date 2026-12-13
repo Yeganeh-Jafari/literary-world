@@ -7,6 +7,7 @@ body {
     min-height: 100vh;
     font-family: "Playfair Display", serif;
     font-weight: 600;
+    
 }
 
 .author {
@@ -20,9 +21,9 @@ body {
 
 
 h1 {
-    font-size:clamp(1rem, 4vw, 2rem);
-    padding-inline: 16px;
-    font-family: "Playfair Display SC", serif;
+    font-size:clamp(1rem, 6vw, 2rem);
+    padding-inline: 0.5rem;
+    font-weight: 900;
 }
 
 h2 {
@@ -37,7 +38,7 @@ li {
 a {
     text-decoration: none;
     color: #8D493A;
-    font-size: 1.3rem;
+    font-size: clamp(1rem, 4.5vw, 1.25rem);
     transition: 0.5s;
 }
 
@@ -62,17 +63,15 @@ nav {
 }
 
 .logo {
-    width: 100%;
+    width: clamp(240px, 40vw, 460px);
     height: auto;
-    max-width: 460px;
     align-self: center;
     padding-top: 5px;
 }
 
 .tile img {
-    width: 100%;
+    width: clamp(140px, 35vw, 200px);
     height: auto;
-    max-width: 200px;
     aspect-ratio: 1;
     border-radius: 50%;
 
@@ -149,6 +148,10 @@ footer ul {
 
     .tiles {
         grid-template: 1fr 1fr / 1fr;
+    }
+
+    .logo {
+        width: clamp(180px, 60vw, 270px);
     }
 
 

@@ -4,11 +4,13 @@ body {
     flex-direction: column;
     margin: 0;
     align-items: center;
-    min-height: 100vh;  
+    min-height: 100vh;
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
 }
 
 .author {
-    font-weight: bold;
+    font-weight: 700;
 }
 
 .poem {
@@ -18,9 +20,15 @@ body {
 
 
 h1 {
-    font-size:clamp(1.5rem, 4vw, 2rem);
+    font-size:clamp(1rem, 4vw, 2rem);
     padding-inline: 16px;
+    font-family: "Playfair Display SC", serif;
 }
+
+h2 {
+    font-size: 1rem;
+}
+
 
 li {
     list-style: none;  
@@ -54,7 +62,7 @@ nav {
 }
 
 .logo {
-    width: 30%;
+    width: 100%;
     height: auto;
     max-width: 460px;
     align-self: center;
@@ -81,30 +89,6 @@ figure {
 }
 
 
-@media (hover:hover) and (pointer: fine) {
-
-    .tile:hover figure{
-        transform: translateY(-10px);
-    }
-
-    .tile:hover img{
-        box-shadow: 5px 5px 5px -2px black;
-    }
-
-    footer a:hover {
-        color: #C08552;
-    }
-
-}
-
-
-
-figcaption {
-    font-family: sans-serif;
-    font-size: 20px;
-}
-
-
 .tiles {
     display: grid;
     width: fit-content;
@@ -121,24 +105,43 @@ footer {
     border-top: #C08552 solid;
     width: 100%;
     justify-content: center;
-    gap: 60px;
+    gap: 70px;
     margin-top: auto;
+    padding-inline: 20px;
+    box-sizing: border-box;
+    
 }
 
 
 footer a {
-    font-family: serif;
-    font-size: 20px;
     color: #8D493A;
     transition: 0.5s;
+    font-size: 1em;
 }
 
 footer ul {
    line-height: 30px;
-   padding-inline: 20px;
+   padding: 0;
+  
 }
 
 
+
+@media (hover:hover) and (pointer: fine) {
+
+    .tile:hover figure{
+        transform: translateY(-10px);
+    }
+
+    .tile:hover img{
+        box-shadow: 5px 5px 5px -2px black;
+    }
+
+    footer a:hover {
+        color: #C08552;
+    }
+
+}
 
 
 @media (max-width:480px) {
